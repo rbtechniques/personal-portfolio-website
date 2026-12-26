@@ -1,95 +1,111 @@
 # 🌐 Personal Developer Portfolio
 
-A simple yet modern, responsive **Personal Developer Portfolio Website** built using HTML and CSS.
+Me make website.
 
-This project brings my personal bio, technical skills, and GitHub projects together in one place, making it easier for visitors to explore my developer journey and work.
+Website tell people who me am, what me know, and what me build.
 
-## ✨ Features
+Everything in one place. Nice and simple.
 
-- **Personal Introduction:** A dedicated hero section introducing me.
-- **About Me:** Information about my background and interests.
-- **Skills Section:** Showcases my technical skills and technologies.
-- **Projects Showcase:** Displays selected projects with descriptions and GitHub links.
-- **Contact Section:** Provides links to connect with me.
-- **Responsive Design:** Works across desktop, tablet, and mobile devices.
-- **Modern UI:** Dark theme with gradient accents, hover effects, and smooth scrolling.
+## ✨ What website do?
 
-## 🛠️ Technologies Used
+- **Introduction:** Me say hello.
+- **About Me:** Me tell story.
+- **Skills:** Me show what me know.
+- **Projects:** Me show things me build.
+- **Contact:** People can find me.
+- **Responsive:** Big screen good. Small screen also good.
+- **Dark theme:** Because dark look cool.
 
-- HTML5
-- CSS3
-- Google Fonts
-- Flexbox
-- CSS Grid
-- CSS Media Queries
+## 🛠️ Tools me use
 
-## 📁 Project Structure
+- HTML5 — Make skeleton.
+- CSS3 — Make pretty.
+- Google Fonts — Make words look nice.
+- Flexbox — Put things in place.
+- CSS Grid — Put more things in place.
+- Media Queries — Make small screen happy.
 
-```text
+## 📁 Where things live
+
+```text id="8p4kzq"
 Personal-Developer-Portfolio/
 │
-├── index.html
-├── style.css
-└── README.md
+├── index.html    ← Website brain
+├── style.css     ← Website clothes
+└── README.md     ← You reading this
 ```
 
-## 🚀 Getting Started
+## 🚀 How to run
 
-Follow these steps to run the project locally.
+**1. Get code**
 
-**1. Clone the repository**
-
-```bashgit
+```bash
 git clone https://github.com/rbtechniques/personal-portfolio-website
 ```
 
-**2. Navigate to the project folder**
+**2. Go inside folder**
 
 ```bash
 cd personal-portfolio-website
 ```
 
-**3. Open the website**
+**3. Open website**
 
-Open `index.html` in your preferred web browser.
+Open `index.html` in browser.
 
-No additional installation or dependencies are required.
+Website work.
 
-## 🎨 Customization
+No install. No extra things. Life good.
 
-You can personalize the portfolio by:
+## 🎨 Make website yours
 
-- Updating the name and introduction in `index.html`.
-- Adding your own GitHub repositories.
-- Changing the skills and technologies displayed.
-- Updating your social media and contact links.
-- Modifying colors, fonts, and layouts in `style.css`.
+- Change name.
+- Write own story.
+- Add own skills.
+- Show own projects.
+- Add contact links.
+- Change colors.
+- Make things pretty.
 
-## 🎯 Project Objective
+Play with `index.html` and `style.css`.
 
-The main objective of this project is to create a centralized online presence where I can showcase my skills, introduce myself, and display my development projects.
+## 🎯 Why me build?
 
-It also helped me practice the fundamentals of HTML and CSS, including webpage structuring, styling, responsive layouts, and modern UI design.
+Me need place on internet.
 
-## 🔮 Future Improvements
+People see me.
 
-- Add JavaScript for interactive elements.
-- Integrate GitHub API to fetch repositories automatically.
-- Add a downloadable resume.
-- Include animations and additional project filters.
-- Deploy the portfolio using GitHub Pages.
+People see skills.
+
+People see projects.
+
+Me also learn HTML and CSS while making it.
+
+Win-win.
+
+## 🔮 Things me add later
+
+- [ ] JavaScript for cool things
+- [ ] GitHub API to find projects automatically
+- [ ] Resume download button
+- [ ] More animations
+- [ ] Project filters
+- [ ] Put website on GitHub Pages
 
 ## 🌍 Live Demo
 
-Coming Soon!
+Not yet.
 
-## 👨‍💻 Author
+Soon maybe.
+
+## 👨‍💻 Who make?
 
 **Rahul Bishnoi**
 
+Me.
 
 ---
 
-⭐ If you like this project, consider giving it a star!
+⭐ Like website? Give star. Me happy.
 
-**Built with ❤️ using HTML & CSS.**
+**Made with HTML, CSS and few brain cells.**
